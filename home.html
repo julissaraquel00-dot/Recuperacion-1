@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmprendeSV - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="home.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>EmprendeSV</span>
+            </a>
+        </div>
+        <div class="nav-center">
+            <div class="dropdown">
+                <button class="dropbtn">CATEGORIAS <i class="fa-solid fa-caret-down"></i></button>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="Categorias">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="location">
+                <i class="fa-solid fa-location-dot"></i> El Salvador
+            </div>
+            <a href="home.html" class="nav-inicio active">INICIO</a>
+        </div>
+    </header>
+
+    <!-- Main Banner -->
+    <section class="main-banner">
+        <div class="banner-container">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=80" alt="Libros y Emprendimiento iStock">
+            <div class="banner-watermark">iStock</div>
+        </div>
+    </section>
+
+    <!-- Featured Books Section -->
+    <main class="container">
+        <section class="featured-books">
+            <h2>LIBROS DESTACADOS:</h2>
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <div class="book-card">
+                    <div class="book-cover lean-cover">
+                        <h3>METODOLOGIA</h3>
+                        <h2>LEAN STARTUP</h2>
+                        <p>Eric Ries</p>
+                    </div>
+                    <div class="book-info">
+                        <h4>MÉTODO LEAN STARTUP</h4>
+                        <p class="price">$3.50</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <a href="detalle-lean.html" class="btn-detalle">Ver Detalle</a>
+                    </div>
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book-card">
+                    <div class="book-cover black-cover">
+                        <h3>el libro</h3>
+                        <h2>negro del</h2>
+                        <h3>emprendedor</h3>
+                        <p>Fernando Trías de Bes</p>
+                    </div>
+                    <div class="book-info">
+                        <h4>Libro negro del emprendedor</h4>
+                        <p class="price">$10.00 y $20.00</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        </div>
+                        <a href="detalle-negro.html" class="btn-detalle">Ver Detalle</a>
+                    </div>
+                </div>
+
+                <!-- Book 3 -->
+                <div class="book-card">
+                    <div class="book-cover manual-cover">
+                        <h3>EL</h3>
+                        <h2>MANUAL</h2>
+                        <h3>DEL EMPRENDEDOR</h3>
+                        <p>Steve Blank y Bob Dorf</p>
+                    </div>
+                    <div class="book-info">
+                        <h4>El manual del emprendedor</h4>
+                        <p class="price">$20.00</p>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <a href="detalle-manual.html" class="btn-detalle">Ver Detalle</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <span class="page-num active">1</span>
+                <span class="page-num">2</span>
+                <span class="page-num">3</span>
+                <span class="page-num">4</span>
+                <span class="page-num">5</span>
+                <span class="page-next">Siguiente</span>
+            </div>
+        </section>
+
+        <!-- News and Articles Section -->
+        <section class="news-section">
+            <h2>NOTICIAS Y ARTÍCULOS RECIENTES</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <h3>Cómo Iniciar tu Propio Negocio</h3>
+                    <p>Descubre los pasos fundamentales para transformar tu idea en un negocio exitoso y sostenible.</p>
+                </div>
+                <div class="news-card">
+                    <h3>Las Mejores Lecturas para Emprendedores</h3>
+                    <p>Una selección de los libros imprescindibles que todo líder empresarial debe leer para triunfar.</p>
+                </div>
+                <div class="news-card">
+                    <h3>Entrevista con un Autor de Bestsellers</h3>
+                    <p>Conoce los secretos y consejos detrás de algunos de los libros más vendidos sobre emprendimiento.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Institutional Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Acerca de EmprendeSV</h3>
+                <p>En EmprendeSV, nos dedicamos a empoderar a los emprendedores con los recursos y conocimientos necesarios para lanzar y hacer crecer sus negocios. Nuestra misión es inspirar a la próxima generación de líderes empresariales.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="home.html">Inicio</a></li>
+                    <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Síguenos en Redes Sociales</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <p class="newsletter-text">Suscríbete a nuestro boletín para recibir las últimas novedades y recursos directamente en tu bandeja de entrada.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico">
+                    <button type="submit">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 EmprendeSV. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
